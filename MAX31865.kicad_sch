@@ -7398,7 +7398,7 @@
 				)
 			)
 		)
-		(property "MPN" "TSW-108-09-G-S"
+		(property "MPN" "TSW-108-23-G-S"
 			(at 134.62 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -7420,7 +7420,7 @@
 				)
 			)
 		)
-		(property "SPN" "SAM12332-ND"
+		(property "SPN" "612-TSW-108-23-G-S-ND"
 			(at 134.62 157.48 0)
 			(hide yes)
 			(show_name no)

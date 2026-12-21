@@ -7974,7 +7974,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "TSW-108-09-G-S"
+		(property "MPN" "TSW-108-23-G-S"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -8002,7 +8002,7 @@
 				(justify mirror)
 			)
 		)
-		(property "SPN" "SAM12332-ND"
+		(property "SPN" "612-TSW-108-23-G-S-ND"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
