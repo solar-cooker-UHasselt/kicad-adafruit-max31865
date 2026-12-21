@@ -5210,7 +5210,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "1579aebf-5fb5-4547-a258-6e100d717249")
 		(property "Reference" "JP3"
@@ -5336,7 +5336,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "162eb35b-25ba-4dbb-b382-6d28becc3602")
 		(property "Reference" "JP2"
@@ -5664,7 +5664,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2c4aed74-3425-40f9-98be-72bec7bb9528")
 		(property "Reference" "U$19"
@@ -7860,7 +7860,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "bb864ff6-2e08-4591-9a81-33edaadf185f")
 		(property "Reference" "U$18"
@@ -8305,7 +8305,7 @@
 		(exclude_from_sim yes)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "dee88c3c-5e53-441a-b8f5-4938014e6fc6")
 		(property "Reference" "JP1"
