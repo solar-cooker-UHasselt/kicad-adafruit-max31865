@@ -2600,172 +2600,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "external_library:MIC5225"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0.762 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MIC5225_1_0"
-				(pin power_in line
-					(at -2.54 6.35 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 1.27 0)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 3.81 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 12.7 2.54 180)
-					(length 2.54)
-					(name "P4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 12.7 5.08 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "MIC5225_1_1"
-				(rectangle
-					(start 0 7.62)
-					(end 10.16 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -3274,6 +3108,197 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "solar_cooker:MIC5225-3.3YM5"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.62 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "MIC5225-3.3YM5"
+				(at -7.62 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MIC5225-Ultra-Low-Quiescent-Current-150mA-MicroCap-Low-Dropout-Regulator-DS20006683.pdf"
+				(at -6.35 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "150 mA LDO regulator, fixed 3.3 V, ultra-low quiescent current, SOT-23-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Microchip LDO low-dropout voltage regulator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23?5*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MIC5225-3.3YM5_0_1"
+				(rectangle
+					(start -7.62 -5.08)
+					(end 7.62 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MIC5225-3.3YM5_1_1"
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "JP1 to GND for 2/4-wire, to FORCE+ for 3-wire"
 		(exclude_from_sim no)
@@ -3344,7 +3369,7 @@
 		(uuid "15e7d474-830f-4f3c-959a-ca96dbce1e44")
 	)
 	(junction
-		(at 91.44 114.3)
+		(at 91.44 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "16fb0d1e-a570-4eed-8bc4-45720d11906d")
@@ -3378,12 +3403,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5d9ee235-7b17-45c6-9536-6736a1f6b360")
-	)
-	(junction
-		(at 127 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "68d4e3d6-6b9f-49c0-b71f-7daea417a913")
 	)
 	(junction
 		(at 162.56 109.22)
@@ -3456,10 +3475,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef52ad5c-8159-40d0-9920-a9e530c91718")
-	)
-	(no_connect
-		(at 86.36 116.84)
-		(uuid "7842570f-c163-431f-8bc4-6b57c2b3064c")
 	)
 	(wire
 		(pts
@@ -3683,7 +3698,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 115.57) (xy 68.58 113.03)
+			(xy 68.58 118.11) (xy 68.58 113.03)
 		)
 		(stroke
 			(width 0.1524)
@@ -3783,16 +3798,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 118.11) (xy 68.58 118.11)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "434c9ebe-aea9-4d7c-b50c-77d009b66ef1")
-	)
-	(wire
-		(pts
 			(xy 144.78 99.06) (xy 156.21 99.06)
 		)
 		(stroke
@@ -3843,7 +3848,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 128.27) (xy 63.5 128.27)
+			(xy 78.74 128.27) (xy 63.5 128.27)
 		)
 		(stroke
 			(width 0.1524)
@@ -4083,16 +4088,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 54.61) (xy 127 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "78c6da00-acd6-46b4-86bc-e42fa69c1ecb")
-	)
-	(wire
-		(pts
 			(xy 132.08 114.3) (xy 132.08 119.38)
 		)
 		(stroke
@@ -4120,16 +4115,6 @@
 			(type solid)
 		)
 		(uuid "7f33506c-cbf1-4c4a-b912-859ac6173d47")
-	)
-	(wire
-		(pts
-			(xy 71.12 115.57) (xy 68.58 115.57)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "81b2684a-f684-4042-b5c3-ac4e3484f9e8")
 	)
 	(wire
 		(pts
@@ -4173,16 +4158,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 113.03) (xy 68.58 113.03)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "9b79e602-7b7e-43b9-8949-4d601dcfe0ec")
-	)
-	(wire
-		(pts
 			(xy 175.26 92.71) (xy 175.26 97.79)
 		)
 		(stroke
@@ -4193,7 +4168,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 114.3) (xy 91.44 119.38)
+			(xy 91.44 113.03) (xy 91.44 119.38)
 		)
 		(stroke
 			(width 0.1524)
@@ -4233,7 +4208,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 114.3) (xy 91.44 114.3)
+			(xy 88.9 113.03) (xy 91.44 113.03)
 		)
 		(stroke
 			(width 0.1524)
@@ -4300,16 +4275,6 @@
 			(type solid)
 		)
 		(uuid "b664d3f6-9423-403d-b591-61ce759fa371")
-	)
-	(wire
-		(pts
-			(xy 119.38 52.07) (xy 119.38 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6b9c454-89ec-4a02-8832-934129d0f5ad")
 	)
 	(wire
 		(pts
@@ -4633,7 +4598,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 114.3) (xy 91.44 109.22)
+			(xy 91.44 113.03) (xy 91.44 109.22)
 		)
 		(stroke
 			(width 0.1524)
@@ -4643,7 +4608,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 118.11) (xy 68.58 128.27)
+			(xy 78.74 123.19) (xy 78.74 128.27)
 		)
 		(stroke
 			(width 0.1524)
@@ -4938,8 +4903,8 @@
 		)
 	)
 	(symbol
-		(lib_id "external_library:MIC5225")
-		(at 73.66 119.38 0)
+		(lib_id "solar_cooker:MIC5225-3.3YM5")
+		(at 78.74 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4949,7 +4914,7 @@
 		(dnp no)
 		(uuid "0e164449-0cab-47b5-b1df-cee1a9a9e0fc")
 		(property "Reference" "U2"
-			(at 74.93 108.458 0)
+			(at 72.39 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4959,7 +4924,7 @@
 			)
 		)
 		(property "Value" "MIC5225"
-			(at 77.216 110.49 0)
+			(at 80.01 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4969,7 +4934,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 73.66 120.65 0)
+			(at 78.74 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4980,7 +4945,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 120.65 0)
+			(at 78.74 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4991,7 +4956,7 @@
 			)
 		)
 		(property "Description" "IC REG LINEAR 3.3V 150MA SOT23-5"
-			(at 73.66 120.65 0)
+			(at 78.74 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5002,7 +4967,7 @@
 			)
 		)
 		(property "MPN" "MIC5225-3.3YM5-TR"
-			(at 73.66 119.38 0)
+			(at 78.74 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5013,7 +4978,7 @@
 			)
 		)
 		(property "Manufacturer" "Microchip Technology"
-			(at 73.66 119.38 0)
+			(at 78.74 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5024,7 +4989,7 @@
 			)
 		)
 		(property "SPN" "576-2980-2-ND"
-			(at 73.66 119.38 0)
+			(at 78.74 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5035,7 +5000,7 @@
 			)
 		)
 		(property "Supplier" "DigiKey"
-			(at 73.66 119.38 0)
+			(at 78.74 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6099,83 +6064,6 @@
 			(project "MAX31865"
 				(path "/7d3dfe06-ad22-4135-8721-3b06d69e4560"
 					(reference "#U$02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 119.38 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "47ea9c5a-79fe-4e24-a9d3-e47ec392456d")
-		(property "Reference" "#FLG02"
-			(at 119.38 50.165 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 119.38 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 119.38 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 119.38 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3972c322-5705-40fe-90dd-49d689db1c74")
-		)
-		(instances
-			(project "MAX31865"
-				(path "/7d3dfe06-ad22-4135-8721-3b06d69e4560"
-					(reference "#FLG02")
 					(unit 1)
 				)
 			)
