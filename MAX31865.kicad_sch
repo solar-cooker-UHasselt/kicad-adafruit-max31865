@@ -3308,7 +3308,7 @@
 		)
 		(uuid "47246123-c4b2-45e0-afac-2beb1b12797b")
 	)
-	(text "JP2 closed on 2/3-wire setups, open for 4-wire"
+	(text "JP3 closed for 2/3-wire, JP2 closed for 2-wire only, both open for 4-wire"
 		(exclude_from_sim no)
 		(at 149.86 139.7 0)
 		(effects
