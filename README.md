@@ -29,16 +29,24 @@ the temperature of three 4-wire PT100 probes over SPI, one board per probe.
 ### Requirements
 
 - [KiCad 10](https://www.kicad.org/download/), to open and edit the board
-- [git](https://git-scm.com), to clone the repo
+- [git](https://git-scm.com), to clone the repo with its library
 - Optional, for the checks: [just](https://just.systems)
 
 ### Clone
 
+Own symbols and footprints come from
+[kicad-common](https://github.com/solar-cooker-UHasselt/kicad-common), a git submodule
+at `kicad-common/`. Clone with it:
+
 ```bash
-git clone https://github.com/solar-cooker-UHasselt/kicad-adafruit-max31865.git
+git clone --recurse-submodules https://github.com/solar-cooker-UHasselt/kicad-adafruit-max31865.git
 ```
 
-Own symbols, footprints and 3D models are in `external/`, in the repo itself.
+Or, in a clone made without it:
+
+```bash
+git submodule update --init
+```
 
 ## Usage
 
