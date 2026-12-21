@@ -16,8 +16,7 @@ Changes to the board setup, CI or docs are made and tested in the reference repo
 [kicad-adafruit-ds3231](https://github.com/solar-cooker-UHasselt/kicad-adafruit-ds3231),
 first, then copied here.
 
-Not here yet, unlike ds3231: the `kicad-common` submodule (own parts are still in
-`external/`), the Eurocircuits design rules (`.kicad_dru`) and Renovate.
+Not here yet, unlike ds3231: the Eurocircuits design rules (`.kicad_dru`) and Renovate.
 
 ## Repository map
 
@@ -26,9 +25,9 @@ MAX31865.kicad_pro        # project: board setup, pinned libraries, revision
 MAX31865.kicad_sch        # schematic
 MAX31865.kicad_pcb        # board layout
 drawing_sheet.kicad_wks   # title block and logos, this repo's own copy
-sym-lib-table             # symbol library: external_library from external/
-fp-lib-table              # footprint library: external_footprints from external/
-external/                 # own symbols, footprints and 3D models
+sym-lib-table             # symbol library: solar_cooker from kicad-common
+fp-lib-table              # footprint library: solar_cooker from kicad-common
+kicad-common/             # git submodule, own symbols, footprints and 3D models
 justfile                  # ERC, DRC, PDFs, local CI
 .github/workflows/        # thin wrappers calling kicad-ci at @v1
 .github/CODEOWNERS        # who approves pull requests
@@ -37,21 +36,24 @@ justfile                  # ERC, DRC, PDFs, local CI
 
 ## Where things live
 
-| To change…                                   | Edit                                                 |
-| -------------------------------------------- | ---------------------------------------------------- |
-| The circuit                                  | `MAX31865.kicad_sch` in KiCad, then F8 to the board  |
-| Placement, routing, zones                    | `MAX31865.kicad_pcb` in KiCad                        |
-| An own symbol, footprint or 3D model         | `external/`, in KiCad's symbol and footprint editors |
-| ERC/DRC in CI, the board page, KiBot outputs | the `kicad-ci` repo, then move its `v1` tag          |
-| Which kicad-ci workflows run, and when       | `.github/workflows/`                                 |
+| To change…                                   | Edit                                                    |
+| -------------------------------------------- | ------------------------------------------------------- |
+| The circuit                                  | `MAX31865.kicad_sch` in KiCad, then F8 to the board     |
+| Placement, routing, zones                    | `MAX31865.kicad_pcb` in KiCad                           |
+| An own symbol, footprint or 3D model         | the `kicad-common` repo, then update the submodule here |
+| ERC/DRC in CI, the board page, KiBot outputs | the `kicad-ci` repo, then move its `v1` tag             |
+| Which kicad-ci workflows run, and when       | `.github/workflows/`                                    |
 
 The maintainer edits the schematic and board in KiCad. Agents read the files, run the
 checks, and change text files (`sym-lib-table`, `.kicad_pro` fields, workflows, docs).
 
 ## Setup
 
-Nothing to set up after the clone: the own parts are in `external/`. Needs KiCad 10
-(`kicad-cli`) and just. `just ci` also needs act and Docker.
+```bash
+git submodule update --init   # or: just setup
+```
+
+Needs KiCad 10 (`kicad-cli`) and just. `just ci` also needs act and Docker.
 
 ## Checks
 

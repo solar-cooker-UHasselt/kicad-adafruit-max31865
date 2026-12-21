@@ -14,6 +14,8 @@ Each document and the one type it is:
 | `.agents/commit_conventions.md`        | reference |
 | `.agents/documentation_conventions.md` | reference |
 
+`kicad-common/` is a submodule with its own docs, not checked here.
+
 ## Where things go
 
 - **`docs/`**: none yet.
