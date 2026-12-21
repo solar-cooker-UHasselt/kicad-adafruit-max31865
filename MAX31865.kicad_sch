@@ -5798,7 +5798,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "external_footprints:MAX31865ATP+"
+		(property "Footprint" "Package_DFN_QFN:TQFN-20-1EP_5x5mm_P0.65mm_EP3.25x3.25mm"
 			(at 133.35 113.03 0)
 			(hide yes)
 			(show_name no)
