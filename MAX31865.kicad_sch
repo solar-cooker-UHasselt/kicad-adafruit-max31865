@@ -3320,12 +3320,6 @@
 		(uuid "88bb8687-6cc7-451a-b418-970ca234ca66")
 	)
 	(junction
-		(at 153.67 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0e16a1ed-3fa7-4de4-a153-eb0d1dd84db1")
-	)
-	(junction
 		(at 175.26 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3729,16 +3723,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 99.06) (xy 156.21 99.06)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "2e7aa8d6-2155-4e09-8eef-0b63d1664fcf")
-	)
-	(wire
-		(pts
 			(xy 175.26 109.22) (xy 184.15 109.22)
 		)
 		(stroke
@@ -3809,7 +3793,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 99.06) (xy 153.67 99.06)
+			(xy 144.78 99.06) (xy 156.21 99.06)
 		)
 		(stroke
 			(width 0.1524)
@@ -4486,16 +4470,6 @@
 			(type default)
 		)
 		(uuid "d2d481eb-5e17-4245-84d3-a4402a1b9beb")
-	)
-	(wire
-		(pts
-			(xy 153.67 99.06) (xy 153.67 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d426a666-63d5-4e75-808b-8df83016e634")
 	)
 	(wire
 		(pts
@@ -6946,84 +6920,6 @@
 			(project "MAX31865"
 				(path "/7d3dfe06-ad22-4135-8721-3b06d69e4560"
 					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 153.67 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "71ea1604-8d1f-448d-b6ee-db2fc75ac37a")
-		(property "Reference" "#U$08"
-			(at 153.67 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 153.924 103.886 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.0795)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 153.67 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 153.67 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8038a260-abbe-4bc5-a7be-c7578df390e9")
-		)
-		(instances
-			(project "MAX31865"
-				(path "/7d3dfe06-ad22-4135-8721-3b06d69e4560"
-					(reference "#U$08")
 					(unit 1)
 				)
 			)
