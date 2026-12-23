@@ -5087,7 +5087,7 @@
 				)
 			)
 		)
-		(property "Description" "10µF ±10% 16V Ceramic Capacitor X5R 0805 (2012 Metric)"
+		(property "Description" "10 µF ±10% 16V Ceramic Capacitor X7R 0805 (2012 Metric)"
 			(at 91.44 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5120,7 +5120,7 @@
 				)
 			)
 		)
-		(property "SPN" "GPC0805106-16"
+		(property "SPN" "GPC0805106-16-X7R"
 			(at 91.44 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -8104,7 +8104,7 @@
 				)
 			)
 		)
-		(property "Description" "10µF ±10% 16V Ceramic Capacitor X5R 0805 (2012 Metric)"
+		(property "Description" "10 µF ±10% 16V Ceramic Capacitor X7R 0805 (2012 Metric)"
 			(at 63.5 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -8137,7 +8137,7 @@
 				)
 			)
 		)
-		(property "SPN" "GPC0805106-16"
+		(property "SPN" "GPC0805106-16-X7R"
 			(at 63.5 120.65 0)
 			(hide yes)
 			(show_name no)
