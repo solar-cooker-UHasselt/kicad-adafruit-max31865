@@ -60,3 +60,7 @@ pdf: sch-pdf pcb-pdf
 open: pdf
     {{ opener }} outputs/{{ board }}-schematic.pdf
     {{ opener }} outputs/{{ board }}-board.pdf
+
+# Show the unstaged changes and the last commit with kiri, or more versions: just kiri 5
+kiri versions="2":
+    kiri --remove --last {{ versions }} {{ board }}.kicad_pro
