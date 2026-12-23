@@ -20,6 +20,8 @@ the temperature of three 4-wire PT100 probes over SPI, one board per probe.
 - [Board page](https://solar-cooker-uhasselt.github.io/kicad-adafruit-max31865/): 3D
   renders, drawings, schematic and board PDF, interactive BOM and the BOM CSV for
   Eurocircuits, rebuilt by CI on every push to `main`
+- [Past orders](https://github.com/solar-cooker-UHasselt/kicad-adafruit-max31865/releases): the files of
+  each version we ordered
 - [PCB source](https://github.com/adafruit/Adafruit-MAX31865-PCB): Adafruit's Eagle
   files
 - [Adafruit guide](https://learn.adafruit.com/adafruit-max31865-rtd-pt100-amplifier):
