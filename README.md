@@ -83,6 +83,14 @@ The board is Adafruit's design, by Limor Fried/Ladyada for Adafruit Industries
 ([PCB source](https://github.com/adafruit/Adafruit-MAX31865-PCB)). The KiCad 10 port is
 by Lowie Van Vyve for the UHasselt solar cooker project.
 
+Changes from Adafruit's design:
+
+- Converted from Eagle to KiCad 10, with the layout partly rerouted and our logo
+  added
+- One 4-pin screw terminal (J2) instead of two 2-pin ones
+- JP1 bridged by default instead of open
+- Mounting holes of 2.2 mm instead of 2.5 mm
+
 Adafruit invests time and resources providing this open source design. Please support
 Adafruit and open-source hardware by purchasing products from
 [Adafruit](https://www.adafruit.com).
